@@ -1,0 +1,517 @@
+[
+  {
+    "id": "x_goblet_squat",
+    "zh": "高脚杯深蹲",
+    "name": "Goblet Squat"
+  },
+  {
+    "id": "x_smith_machine_squat",
+    "zh": "史密斯深蹲",
+    "name": "Smith Machine Squat"
+  },
+  {
+    "id": "x_barbell_back_squat",
+    "zh": "杠铃背蹲",
+    "name": "Barbell Back Squat"
+  },
+  {
+    "id": "x_front_squat",
+    "zh": "杠铃前蹲",
+    "name": "Front Squat"
+  },
+  {
+    "id": "x_box_squat",
+    "zh": "箱式深蹲",
+    "name": "Box Squat"
+  },
+  {
+    "id": "x_split_squat",
+    "zh": "原地分腿蹲",
+    "name": "Split Squat"
+  },
+  {
+    "id": "x_reverse_lunge",
+    "zh": "后撤弓步",
+    "name": "Reverse Lunge"
+  },
+  {
+    "id": "x_walking_lunge",
+    "zh": "行走弓步",
+    "name": "Walking Lunge"
+  },
+  {
+    "id": "x_bulgarian_split_squat",
+    "zh": "保加利亚分腿蹲",
+    "name": "Bulgarian Split Squat"
+  },
+  {
+    "id": "x_step_up",
+    "zh": "登阶",
+    "name": "Step Up"
+  },
+  {
+    "id": "x_single_leg_leg_press",
+    "zh": "单腿腿举",
+    "name": "Single Leg Leg Press"
+  },
+  {
+    "id": "x_hack_squat_machine",
+    "zh": "哈克深蹲机",
+    "name": "Hack Squat Machine"
+  },
+  {
+    "id": "x_leg_extension",
+    "zh": "坐姿腿屈伸",
+    "name": "Leg Extension"
+  },
+  {
+    "id": "x_lying_leg_curl",
+    "zh": "俯卧腿弯举",
+    "name": "Lying Leg Curl"
+  },
+  {
+    "id": "x_standing_leg_curl",
+    "zh": "站姿腿弯举",
+    "name": "Standing Leg Curl"
+  },
+  {
+    "id": "x_dumbbell_hip_thrust",
+    "zh": "哑铃臀推",
+    "name": "Dumbbell Hip Thrust"
+  },
+  {
+    "id": "x_barbell_hip_thrust",
+    "zh": "杠铃臀推",
+    "name": "Barbell Hip Thrust"
+  },
+  {
+    "id": "x_hip_thrust_machine",
+    "zh": "臀推机",
+    "name": "Hip Thrust Machine"
+  },
+  {
+    "id": "x_single_leg_glute_bridge",
+    "zh": "单腿臀桥",
+    "name": "Single Leg Glute Bridge"
+  },
+  {
+    "id": "x_cable_glute_kickback",
+    "zh": "绳索臀后踢",
+    "name": "Cable Glute Kickback"
+  },
+  {
+    "id": "x_quadruped_donkey_kick",
+    "zh": "四点跪姿后踢",
+    "name": "Quadruped Donkey Kick"
+  },
+  {
+    "id": "x_banded_lateral_walk",
+    "zh": "弹力带侧移",
+    "name": "Banded Lateral Walk"
+  },
+  {
+    "id": "x_clamshell",
+    "zh": "蚌式开合",
+    "name": "Clamshell"
+  },
+  {
+    "id": "x_side_lying_leg_raise",
+    "zh": "侧卧抬腿",
+    "name": "Side Lying Leg Raise"
+  },
+  {
+    "id": "x_cable_hip_abduction",
+    "zh": "绳索髋外展",
+    "name": "Cable Hip Abduction"
+  },
+  {
+    "id": "x_cable_hip_adduction",
+    "zh": "绳索髋内收",
+    "name": "Cable Hip Adduction"
+  },
+  {
+    "id": "x_sumo_deadlift",
+    "zh": "相扑硬拉",
+    "name": "Sumo Deadlift"
+  },
+  {
+    "id": "x_trap_bar_deadlift",
+    "zh": "六角杠硬拉",
+    "name": "Trap Bar Deadlift"
+  },
+  {
+    "id": "x_conventional_deadlift",
+    "zh": "传统硬拉",
+    "name": "Conventional Deadlift"
+  },
+  {
+    "id": "x_single_leg_romanian_deadlift",
+    "zh": "单腿罗马尼亚硬拉",
+    "name": "Single Leg Romanian Deadlift"
+  },
+  {
+    "id": "x_kettlebell_deadlift",
+    "zh": "壶铃硬拉",
+    "name": "Kettlebell Deadlift"
+  },
+  {
+    "id": "x_good_morning",
+    "zh": "早安式髋铰链",
+    "name": "Good Morning"
+  },
+  {
+    "id": "x_seated_calf_raise",
+    "zh": "坐姿提踵",
+    "name": "Seated Calf Raise"
+  },
+  {
+    "id": "x_leg_press_calf_raise",
+    "zh": "腿举机提踵",
+    "name": "Leg Press Calf Raise"
+  },
+  {
+    "id": "x_tibialis_raise",
+    "zh": "胫骨前肌抬脚",
+    "name": "Tibialis Raise"
+  },
+  {
+    "id": "x_assisted_pull_up",
+    "zh": "辅助引体向上",
+    "name": "Assisted Pull Up"
+  },
+  {
+    "id": "x_pull_up",
+    "zh": "正握引体向上",
+    "name": "Pull Up"
+  },
+  {
+    "id": "x_chin_up",
+    "zh": "反握引体向上",
+    "name": "Chin Up"
+  },
+  {
+    "id": "x_close_grip_lat_pulldown",
+    "zh": "窄握高位下拉",
+    "name": "Close Grip Lat Pulldown"
+  },
+  {
+    "id": "x_underhand_lat_pulldown",
+    "zh": "反握高位下拉",
+    "name": "Underhand Lat Pulldown"
+  },
+  {
+    "id": "x_single_arm_lat_pulldown",
+    "zh": "单臂高位下拉",
+    "name": "Single Arm Lat Pulldown"
+  },
+  {
+    "id": "x_machine_seated_row",
+    "zh": "坐姿划船机",
+    "name": "Machine Seated Row"
+  },
+  {
+    "id": "x_chest_supported_dumbbell_row",
+    "zh": "胸托哑铃划船",
+    "name": "Chest Supported Dumbbell Row"
+  },
+  {
+    "id": "x_one_arm_dumbbell_row",
+    "zh": "单臂哑铃划船",
+    "name": "One Arm Dumbbell Row"
+  },
+  {
+    "id": "x_bent_over_barbell_row",
+    "zh": "俯身杠铃划船",
+    "name": "Bent Over Barbell Row"
+  },
+  {
+    "id": "x_t_bar_row",
+    "zh": "T杆划船",
+    "name": "T Bar Row"
+  },
+  {
+    "id": "x_wide_grip_cable_row",
+    "zh": "宽握绳索划船",
+    "name": "Wide Grip Cable Row"
+  },
+  {
+    "id": "x_straight_arm_pulldown",
+    "zh": "直臂下压",
+    "name": "Straight Arm Pulldown"
+  },
+  {
+    "id": "x_dumbbell_pullover",
+    "zh": "哑铃仰卧上拉",
+    "name": "Dumbbell Pullover"
+  },
+  {
+    "id": "x_reverse_pec_deck",
+    "zh": "反向蝴蝶机",
+    "name": "Reverse Pec Deck"
+  },
+  {
+    "id": "x_face_pull",
+    "zh": "绳索面拉",
+    "name": "Face Pull"
+  },
+  {
+    "id": "x_dumbbell_bench_press",
+    "zh": "哑铃平板卧推",
+    "name": "Dumbbell Bench Press"
+  },
+  {
+    "id": "x_barbell_bench_press",
+    "zh": "杠铃平板卧推",
+    "name": "Barbell Bench Press"
+  },
+  {
+    "id": "x_incline_dumbbell_press",
+    "zh": "上斜哑铃卧推",
+    "name": "Incline Dumbbell Press"
+  },
+  {
+    "id": "x_incline_machine_press",
+    "zh": "上斜推胸机",
+    "name": "Incline Machine Press"
+  },
+  {
+    "id": "x_decline_push_up",
+    "zh": "下斜俯卧撑",
+    "name": "Decline Push Up"
+  },
+  {
+    "id": "x_push_up",
+    "zh": "标准俯卧撑",
+    "name": "Push Up"
+  },
+  {
+    "id": "x_incline_push_up",
+    "zh": "上斜俯卧撑",
+    "name": "Incline Push Up"
+  },
+  {
+    "id": "x_knee_push_up",
+    "zh": "跪姿俯卧撑",
+    "name": "Knee Push Up"
+  },
+  {
+    "id": "x_pec_deck_fly",
+    "zh": "蝴蝶机夹胸",
+    "name": "Pec Deck Fly"
+  },
+  {
+    "id": "x_cable_chest_fly",
+    "zh": "绳索夹胸",
+    "name": "Cable Chest Fly"
+  },
+  {
+    "id": "x_dumbbell_chest_fly",
+    "zh": "哑铃飞鸟",
+    "name": "Dumbbell Chest Fly"
+  },
+  {
+    "id": "x_single_arm_cable_press",
+    "zh": "单臂绳索推胸",
+    "name": "Single Arm Cable Press"
+  },
+  {
+    "id": "x_seated_dumbbell_shoulder_press",
+    "zh": "坐姿哑铃肩推",
+    "name": "Seated Dumbbell Shoulder Press"
+  },
+  {
+    "id": "x_machine_shoulder_press",
+    "zh": "肩推机",
+    "name": "Machine Shoulder Press"
+  },
+  {
+    "id": "x_standing_dumbbell_press",
+    "zh": "站姿哑铃推举",
+    "name": "Standing Dumbbell Press"
+  },
+  {
+    "id": "x_arnold_press",
+    "zh": "阿诺德推举",
+    "name": "Arnold Press"
+  },
+  {
+    "id": "x_cable_lateral_raise",
+    "zh": "绳索侧平举",
+    "name": "Cable Lateral Raise"
+  },
+  {
+    "id": "x_lean_away_lateral_raise",
+    "zh": "倾斜侧平举",
+    "name": "Lean Away Lateral Raise"
+  },
+  {
+    "id": "x_front_raise",
+    "zh": "哑铃前平举",
+    "name": "Front Raise"
+  },
+  {
+    "id": "x_rear_delt_dumbbell_fly",
+    "zh": "俯身反向飞鸟",
+    "name": "Rear Delt Dumbbell Fly"
+  },
+  {
+    "id": "x_cable_rear_delt_fly",
+    "zh": "绳索反向飞鸟",
+    "name": "Cable Rear Delt Fly"
+  },
+  {
+    "id": "x_band_pull_apart",
+    "zh": "弹力带水平拉开",
+    "name": "Band Pull Apart"
+  },
+  {
+    "id": "x_hammer_curl",
+    "zh": "哑铃锤式弯举",
+    "name": "Hammer Curl"
+  },
+  {
+    "id": "x_incline_dumbbell_curl",
+    "zh": "上斜哑铃弯举",
+    "name": "Incline Dumbbell Curl"
+  },
+  {
+    "id": "x_preacher_curl",
+    "zh": "牧师凳弯举",
+    "name": "Preacher Curl"
+  },
+  {
+    "id": "x_cable_biceps_curl",
+    "zh": "绳索二头弯举",
+    "name": "Cable Biceps Curl"
+  },
+  {
+    "id": "x_ez_bar_curl",
+    "zh": "曲杆弯举",
+    "name": "EZ Bar Curl"
+  },
+  {
+    "id": "x_concentration_curl",
+    "zh": "集中弯举",
+    "name": "Concentration Curl"
+  },
+  {
+    "id": "x_overhead_triceps_extension",
+    "zh": "哑铃过顶臂屈伸",
+    "name": "Overhead Triceps Extension"
+  },
+  {
+    "id": "x_cable_overhead_extension",
+    "zh": "绳索过顶臂屈伸",
+    "name": "Cable Overhead Extension"
+  },
+  {
+    "id": "x_triceps_rope_pushdown",
+    "zh": "绳索三头下压",
+    "name": "Triceps Rope Pushdown"
+  },
+  {
+    "id": "x_close_grip_bench_press",
+    "zh": "窄握卧推",
+    "name": "Close Grip Bench Press"
+  },
+  {
+    "id": "x_bench_dip",
+    "zh": "凳上臂屈伸",
+    "name": "Bench Dip"
+  },
+  {
+    "id": "x_triceps_kickback",
+    "zh": "哑铃三头后踢",
+    "name": "Triceps Kickback"
+  },
+  {
+    "id": "x_forearm_plank",
+    "zh": "前臂平板支撑",
+    "name": "Forearm Plank"
+  },
+  {
+    "id": "x_side_plank",
+    "zh": "侧平板支撑",
+    "name": "Side Plank"
+  },
+  {
+    "id": "x_bird_dog",
+    "zh": "鸟狗式",
+    "name": "Bird Dog"
+  },
+  {
+    "id": "x_pallof_press",
+    "zh": "帕洛夫抗旋转推",
+    "name": "Pallof Press"
+  },
+  {
+    "id": "x_cable_crunch",
+    "zh": "绳索卷腹",
+    "name": "Cable Crunch"
+  },
+  {
+    "id": "x_reverse_crunch",
+    "zh": "反向卷腹",
+    "name": "Reverse Crunch"
+  },
+  {
+    "id": "x_crunch",
+    "zh": "仰卧卷腹",
+    "name": "Crunch"
+  },
+  {
+    "id": "x_hanging_knee_raise",
+    "zh": "悬垂屈膝举腿",
+    "name": "Hanging Knee Raise"
+  },
+  {
+    "id": "x_russian_twist",
+    "zh": "俄罗斯转体",
+    "name": "Russian Twist"
+  },
+  {
+    "id": "x_heel_tap",
+    "zh": "仰卧触踵",
+    "name": "Heel Tap"
+  },
+  {
+    "id": "x_farmer_carry",
+    "zh": "农夫行走",
+    "name": "Farmer Carry"
+  },
+  {
+    "id": "x_suitcase_carry",
+    "zh": "单侧提重行走",
+    "name": "Suitcase Carry"
+  },
+  {
+    "id": "x_stationary_bike",
+    "zh": "健身单车",
+    "name": "Stationary Bike"
+  },
+  {
+    "id": "x_stair_climber",
+    "zh": "爬楼机",
+    "name": "Stair Climber"
+  },
+  {
+    "id": "x_treadmill_jog",
+    "zh": "跑步机慢跑",
+    "name": "Treadmill Jog"
+  },
+  {
+    "id": "x_air_bike",
+    "zh": "风阻单车",
+    "name": "Air Bike"
+  },
+  {
+    "id": "x_ski_erg",
+    "zh": "滑雪机",
+    "name": "Ski Erg"
+  },
+  {
+    "id": "x_jump_rope",
+    "zh": "跳绳",
+    "name": "Jump Rope"
+  }
+]
